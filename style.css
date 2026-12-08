@@ -35,7 +35,7 @@ outline: auto;
 
    .buttons{
     display: grid;
-    grid-template-rows: 4, 1fr;
+    grid-template-rows: 4, 4fr;
     gap: 25px;
 }
 
