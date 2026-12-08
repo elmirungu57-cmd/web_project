@@ -1,0 +1,2 @@
+1. Make sure css classes naming is either camel case "btnSignup" or snake_case "btn_signup"
+2. redo css style e.g "<button" is not a valid class name, a good classname is "button" as it is.
